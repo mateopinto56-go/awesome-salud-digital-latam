@@ -2,7 +2,7 @@
 
 > A curated list of standards, terminologies, regulations, open data and open source for digital health in Latin America. Every entry was checked against an official or primary source.
 
-Versión en español: [README.es.md](README.es.md).
+Versión en español: [README.es.md](README.es.md). Contributions welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [CC0](LICENSE).
 
 ## Contents
 
@@ -12,8 +12,6 @@ Versión en español: [README.es.md](README.es.md).
 - [Open data](#open-data)
 - [Open source](#open-source)
 - [Communities](#communities)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Interoperability
 
@@ -72,11 +70,3 @@ Versión en español: [README.es.md](README.es.md).
 - [HL7 Chile](https://hl7chile.cl/) - Chilean HL7 affiliate; its site announces the FHIR Connectathon of 12 to 14 January 2027.
 - [HL7 Mexico](https://hl7mexico.com/) - Mexican HL7 community with FHIR resources.
 - [OpenMRS Talk](https://talk.openmrs.org/) - Discussion forum of the worldwide OpenMRS community.
-
-## Contributing
-
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing an entry. Every entry needs a verifiable source.
-
-## License
-
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](LICENSE)
