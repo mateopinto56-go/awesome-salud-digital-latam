@@ -1,8 +1,8 @@
 # Awesome Salud Digital LATAM [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Salud digital en Latinoamérica: las normas, estándares, terminologías, datos abiertos y software de código abierto sobre los que funcionan los sistemas de salud de la región. Cada entrada se comprobó con una fuente oficial o primaria.
+> Salud digital en Latinoamérica: las normas, estándares, terminologías, datos abiertos y software de código abierto sobre los que funcionan los sistemas de salud de la región.
 
-English version: [README.md](README.md).
+Cada entrada se comprobó con una fuente oficial o primaria. English version: [README.md](README.md). Se aceptan contribuciones: ver [CONTRIBUTING.md](CONTRIBUTING.md). Licencia [CC0](LICENSE).
 
 ## Contenidos
 

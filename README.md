@@ -1,8 +1,8 @@
 # Awesome Digital Health LATAM [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Digital health in Latin America: the standards, terminologies, regulations, open data and open source software that the region's health systems run on. Every entry was checked against an official or primary source.
+> Digital health in Latin America: the standards, terminologies, regulations, open data and open source software that the region's health systems run on.
 
-Versión en español: [README.es.md](README.es.md). Contributions welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [CC0](LICENSE).
+Every entry was checked against an official or primary source. Versión en español: [README.es.md](README.es.md). Contributions welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [CC0](LICENSE).
 
 ## Contents
 
