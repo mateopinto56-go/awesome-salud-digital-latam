@@ -50,7 +50,7 @@ Versión en español: [README.es.md](README.es.md). Contributions welcome: see [
 - [Chile datos.gob.cl](https://datos.gob.cl/) - Open data portal of the Chilean State, with health datasets.
 - [Colombia datos.gov.co](https://www.datos.gov.co/) - National open data portal of Colombia.
 - [Colombia SISPRO](https://www.sispro.gov.co/) - Social protection information system with health indicators, vaccination and affiliation queries.
-- [Mexico CLUES](https://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html) - DGIS catalogue of the Clave Única de Establecimientos de Salud, with variables open to the whole health sector.
+- [Mexico CLUES](http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html) - DGIS catalogue of the Clave Única de Establecimientos de Salud, with variables open to the whole health sector.
 - [Mexico datos.gob.mx](https://datos.gob.mx/) - Plataforma Nacional de Datos Abiertos of Mexico.
 - [PAHO Open Data](https://opendata.paho.org/) - PAHO portal with Core Indicators (140+ indicators since 1995) and Health in the Americas.
 - [Uruguay MSP Data](https://www.gub.uy/ministerio-salud-publica/datos-y-estadisticas/datos) - Data section of the Ministry of Public Health of Uruguay.

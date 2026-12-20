@@ -52,7 +52,7 @@ English version: [README.md](README.md). Se aceptan contribuciones: ver [CONTRIB
 - [Chile: datos.gob.cl](https://datos.gob.cl/) - Portal de datos abiertos del Estado de Chile, con conjuntos de datos de salud.
 - [Colombia: datos.gov.co](https://www.datos.gov.co/) - Portal nacional de datos abiertos de Colombia.
 - [Colombia: SISPRO](https://www.sispro.gov.co/) - Sistema de información de la protección social con indicadores de salud y consultas de vacunación y afiliaciones.
-- [México: CLUES](https://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html) - Catálogo de la DGIS de la Clave Única de Establecimientos de Salud, con variables abiertas a todo el sector salud.
+- [México: CLUES](http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html) - Catálogo de la DGIS de la Clave Única de Establecimientos de Salud, con variables abiertas a todo el sector salud.
 - [México: datos.gob.mx](https://datos.gob.mx/) - Plataforma Nacional de Datos Abiertos de México.
 - [OPS: datos abiertos](https://opendata.paho.org/) - Portal de la OPS con Indicadores Básicos (al menos 140 indicadores desde 1995) y Salud en las Américas.
 - [Uruguay: datos del MSP](https://www.gub.uy/ministerio-salud-publica/datos-y-estadisticas/datos) - Sección de datos del Ministerio de Salud Pública de Uruguay.
