@@ -75,3 +75,13 @@ test('both READMEs list the same URLs in the same sections', () => {
     assert.deepEqual([...urlsOf([s])].sort(), [...urlsOf([b[i]])].sort(), 'section ' + (i + 1) + ' differs');
   });
 });
+
+// GitHub settings that awesome-lint checks (awesome-github rule) once the repo is public.
+// package.json holds them so `gh repo edit` can copy them at publish time.
+test('package.json carries the GitHub description, topics and license', () => {
+  const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
+  assert.ok(pkg.description && pkg.description.length <= 350);
+  assert.ok(pkg.keywords.includes('awesome') && pkg.keywords.includes('awesome-list'));
+  assert.equal(pkg.license, 'CC0-1.0');
+  assert.match(fs.readFileSync(path.join(root, 'LICENSE'), 'utf8'), /^CC0 1\.0 Universal/);
+});

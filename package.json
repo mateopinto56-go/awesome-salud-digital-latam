@@ -2,7 +2,18 @@
   "name": "awesome-salud-digital-latam",
   "version": "0.1.0",
   "private": true,
-  "description": "Curated list of digital health resources in Latin America",
+  "description": "Curated list of standards, terminologies, regulations, open data and open source for digital health in Latin America.",
+  "keywords": [
+    "awesome",
+    "awesome-list",
+    "digital-health",
+    "latin-america",
+    "fhir",
+    "interoperability",
+    "health-informatics",
+    "open-data"
+  ],
+  "homepage": "https://github.com/mateopinto56-go/awesome-salud-digital-latam",
   "license": "CC0-1.0",
   "author": "Mateo Pinto",
   "scripts": {
