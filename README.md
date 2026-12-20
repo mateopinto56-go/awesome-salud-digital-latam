@@ -1,15 +1,15 @@
 # Awesome Digital Health LATAM [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Digital health in Latin America: the standards, terminologies, regulations, open data and open source software that the region's health systems run on.
+> Digital health in Latin America: standards, terminologies, regulations, open data and open source software.
 
-Every entry was checked against an official or primary source. Versión en español: [README.es.md](README.es.md). Contributions welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [CC0](LICENSE).
+Versión en español: [README.es.md](README.es.md). Contributions welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [CC0](LICENSE).
 
 ## Contents
 
 - [Interoperability](#interoperability)
 - [Terminologies](#terminologies)
 - [Standards and regulation](#standards-and-regulation)
-- [Open data](#open-data)
+- [Open data and health information systems](#open-data-and-health-information-systems)
 - [Open source](#open-source)
 - [Communities](#communities)
 
@@ -30,11 +30,11 @@ Every entry was checked against an official or primary source. Versión en espa�
 - [ICD-11](https://icd.who.int/en) - WHO portal for ICD-11 with browser, coding tool and ICD-API.
 - [LOINC International Adoption](https://loinc.org/international/) - LOINC page on national and language adaptations, including Spanish (Argentina, Mexico) and Portuguese (Brazil).
 - [Open Concept Lab](https://openconceptlab.org/) - Open-source, FHIR-enabled terminology platform; its site cites implementations in Haiti and Mexico.
-- [SNOMED International Members](https://www.snomed.org/members) - Member map of SNOMED International, listing Argentina, Chile, Costa Rica, El Salvador and Uruguay in the Americas.
+- [SNOMED International Members](https://www.snomed.org/members) - Member map of SNOMED International, listing Argentina, Chile, Costa Rica, El Salvador and Uruguay among its members in the Americas.
 
 ## Standards and regulation
 
-- [Argentina Digital Health Regulations](https://www.argentina.gob.ar/salud/digital/normativa) - Ministry of Health list of digital health resolutions, including 680/2018 (standards) and 305/2023 (electronic prescription).
+- [Argentina Digital Health Regulations](https://www.argentina.gob.ar/salud/digital/recursos) - Ministry of Health list of digital health resolutions, including 680/2018 (standards) and 305/2023 (electronic prescription).
 - [Brazil LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) - Official text of Law 13.709/2018, the Lei Geral de Proteção de Dados Pessoais.
 - [Brazil SEIDIGI](https://www.gov.br/saude/pt-br/composicao/seidigi) - Ministry of Health secretariat that coordinates the digital transformation of the SUS.
 - [Mexico DGIS](https://www.gob.mx/salud/acciones-y-programas/direccion-general-de-informacion-en-salud-dgis) - Secretaría de Salud page of the Dirección General de Información en Salud, with NOM-024-SSA3-2012 certification.
@@ -42,7 +42,7 @@ Every entry was checked against an official or primary source. Versión en espa�
 - [Uruguay Law 18.331](https://www.impo.com.uy/bases/leyes/18331-2008) - Personal data protection law on the official IMPO legal database.
 - [Uruguay MSP Regulations](https://www.gub.uy/ministerio-salud-publica/institucional/normativa) - Ministry of Public Health page publishing decrees and regulations.
 
-## Open data
+## Open data and health information systems
 
 - [Argentina SISA](https://sisa.msal.gov.ar/) - Sistema Integrado de Información Sanitaria Argentino of the Ministry of Health.
 - [Brazil CNES](https://cnes.datasus.gov.br/) - Cadastro Nacional de Estabelecimentos de Saúde, the national health facility registry.
@@ -50,7 +50,7 @@ Every entry was checked against an official or primary source. Versión en espa�
 - [Chile datos.gob.cl](https://datos.gob.cl/) - Open data portal of the Chilean State, with health datasets.
 - [Colombia datos.gov.co](https://www.datos.gov.co/) - National open data portal of Colombia.
 - [Colombia SISPRO](https://www.sispro.gov.co/) - Social protection information system with health indicators, vaccination and affiliation queries.
-- [Mexico CLUES](http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html) - DGIS catalogue of the Clave Única de Establecimientos de Salud, with variables open to the whole health sector.
+- [Mexico CLUES](https://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html) - DGIS catalogue of the Clave Única de Establecimientos de Salud, with variables open to the whole health sector.
 - [Mexico datos.gob.mx](https://datos.gob.mx/) - Plataforma Nacional de Datos Abiertos of Mexico.
 - [PAHO Open Data](https://opendata.paho.org/) - PAHO portal with Core Indicators (140+ indicators since 1995) and Health in the Americas.
 - [Uruguay MSP Data](https://www.gub.uy/ministerio-salud-publica/datos-y-estadisticas/datos) - Data section of the Ministry of Public Health of Uruguay.
@@ -67,6 +67,6 @@ Every entry was checked against an official or primary source. Versión en espa�
 ## Communities
 
 - [HL7 Brasil](https://hl7.org.br/) - Brazilian HL7 affiliate, a non-profit standards development organization.
-- [HL7 Chile](https://hl7chile.cl/) - Chilean HL7 affiliate; its site announces the FHIR Connectathon of 12 to 14 January 2027.
+- [HL7 Chile](https://hl7chile.cl/) - Chilean HL7 affiliate; its site announces FHIR Connectathon events.
 - [HL7 Mexico](https://hl7mexico.com/) - Mexican HL7 community with FHIR resources.
 - [OpenMRS Talk](https://talk.openmrs.org/) - Discussion forum of the worldwide OpenMRS community.

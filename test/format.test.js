@@ -85,3 +85,13 @@ test('package.json carries the GitHub description, topics and license', () => {
   assert.equal(pkg.license, 'CC0-1.0');
   assert.match(fs.readFileSync(path.join(root, 'LICENSE'), 'utf8'), /^CC0 1\.0 Universal/);
 });
+
+// Contents links must match GitHub's heading anchors (accents are kept, as in github-slugger).
+const slug = (h) => h.trim().toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu, '').replace(/\s/g, '-');
+for (const f of FILES) {
+  test(f + ': contents links point to existing headings', () => {
+    const text = fs.readFileSync(path.join(root, f), 'utf8');
+    const anchors = new Set([...text.matchAll(/^#{2,} (.+)$/gm)].map((m) => slug(m[1])));
+    for (const [, a] of text.matchAll(/^- \[[^\]]+\]\(#([^)]+)\)$/gm)) assert.ok(anchors.has(a), f + ': broken anchor #' + a);
+  });
+}
