@@ -18,11 +18,11 @@ English version: [README.md](README.md). Se aceptan contribuciones: ver [CONTRIB
 ## Interoperabilidad
 
 - [Argentina: estándares de salud digital](https://www.argentina.gob.ar/salud/digital/estandares) - Página del Ministerio de Salud sobre los estándares de interoperabilidad de la Red Nacional de Salud Digital, incluidos FHIR y SNOMED CT (Resolución 680/2018).
-- [Argentina: HSI](https://www.argentina.gob.ar/salud/digital/hsi) - Descripción del Ministerio de Salud de la Historia de Salud Integrada, la historia clínica compartida de la Red Nacional de Salud Digital.
+- [Argentina: HSI](https://www.argentina.gob.ar/salud/digital/hsi) - Página del Ministerio de Salud sobre la Historia de Salud Integrada, una herramienta de código abierto con la información clínica y administrativa de una persona, vinculada a la Red Nacional de Salud Digital.
 - [Brasil: guía de implementación FHIR de la RNDS](https://rnds-fhir.saude.gov.br/) - Guía para conectar sistemas de información en salud a la Rede Nacional de Dados em Saúde (RNDS) con FHIR R4.
 - [Brasil: presentación de la RNDS](https://www.gov.br/saude/pt-br/composicao/seidigi/rnds) - Página del Ministerio de Salud sobre la Rede Nacional de Dados em Saúde (RNDS).
 - [Chile: guía de implementación FHIR Chile Core](https://hl7chile.cl/fhir/ig/clcore/) - Guía Chile Core sobre FHIR R4 publicada por HL7 Chile (v1.9.3, borrador de uso de prueba).
-- [Chile: interoperabilidad MINSAL](https://interoperabilidad.minsal.cl/) - Sitio de documentación del Ministerio de Salud sobre la estrategia nacional de interoperabilidad en salud.
+- [Chile: interoperabilidad MINSAL](https://interoperabilidad.minsal.cl/) - Portal del Ministerio de Salud sobre interoperabilidad en salud, con la arquitectura nacional, los componentes compartidos y los proyectos.
 - [HL7 FHIR](https://hl7.org/fhir/) - Especificación oficial de FHIR de HL7, actualmente en la versión 5.0.0.
 
 ## Terminologías
