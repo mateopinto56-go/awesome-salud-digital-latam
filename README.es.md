@@ -30,7 +30,7 @@ English version: [README.md](README.md). Se aceptan contribuciones: ver [CONTRIB
 - [Adopción internacional de LOINC](https://loinc.org/international/) - Página de LOINC sobre adaptaciones nacionales e idiomas, entre ellos español (Argentina, México) y portugués (Brasil).
 - [CIE-10 en español de la OPS](https://ais.paho.org/classifications/Chapters/) - CIE-10 en línea de la OPS, volumen 1, en español.
 - [CIE-10 versión 2019](https://icd.who.int/browse10/2019/en) - Navegador en línea de la OMS para la CIE-10 versión 2019.
-- [CIE-11](https://icd.who.int/en) - Portal de la OMS para la CIE-11 con navegador, herramienta de codificación y API.
+- [CIE-11](https://icd.who.int/en) - Portal de la OMS para la CIE-11 con navegador, herramienta de codificación e ICD-API.
 - [Miembros de SNOMED International](https://www.snomed.org/members) - Mapa de miembros de SNOMED International, con Argentina, Chile, Costa Rica, El Salvador y Uruguay entre sus miembros de las Américas.
 - [Open Concept Lab](https://openconceptlab.org/) - Plataforma de terminologías de código abierto compatible con FHIR; su sitio cita implementaciones en Haití y México.
 
