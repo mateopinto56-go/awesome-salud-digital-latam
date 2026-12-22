@@ -35,7 +35,7 @@ Versión en español: [README.es.md](README.es.md). Contributions welcome: see [
 ## Standards and regulation
 
 - [Argentina Digital Health Regulations](https://www.argentina.gob.ar/salud/digital/recursos) - Ministry of Health list of digital health resolutions, including 680/2018 (standards) and 305/2023 (electronic prescription).
-- [Brazil LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) - Official text of Law 13.709/2018, the Lei Geral de Proteção de Dados Pessoais.
+- [Brazil LGPD](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) - Official text of Law 13.709/2018, the Lei Geral de Proteção de Dados Pessoais.
 - [Brazil SEIDIGI](https://www.gov.br/saude/pt-br/composicao/seidigi) - Ministry of Health secretariat that coordinates the digital transformation of the SUS.
 - [Mexico DGIS](https://www.gob.mx/salud/acciones-y-programas/direccion-general-de-informacion-en-salud-dgis) - Secretaría de Salud page of the Dirección General de Información en Salud, with NOM-024-SSA3-2012 certification.
 - [Mexico NOM-024-SSA3-2012](https://dof.gob.mx/nota_detalle.php?codigo=5280847&fecha=30/11/2012) - Official text in the Diario Oficial de la Federación on electronic health record systems and health information exchange.

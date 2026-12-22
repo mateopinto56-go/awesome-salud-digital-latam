@@ -37,7 +37,7 @@ English version: [README.md](README.md). Se aceptan contribuciones: ver [CONTRIB
 ## Normas y regulación
 
 - [Argentina: normativa de salud digital](https://www.argentina.gob.ar/salud/digital/recursos) - Lista del Ministerio de Salud de resoluciones de salud digital, entre ellas 680/2018 (estándares) y 305/2023 (receta electrónica).
-- [Brasil: LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) - Texto oficial de la Ley 13.709/2018, la Lei Geral de Proteção de Dados Pessoais.
+- [Brasil: LGPD](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) - Texto oficial de la Ley 13.709/2018, la Lei Geral de Proteção de Dados Pessoais.
 - [Brasil: SEIDIGI](https://www.gov.br/saude/pt-br/composicao/seidigi) - Secretaría del Ministerio de Salud que coordina la transformación digital del SUS.
 - [México: DGIS](https://www.gob.mx/salud/acciones-y-programas/direccion-general-de-informacion-en-salud-dgis) - Página de la Dirección General de Información en Salud de la Secretaría de Salud, con la certificación NOM-024-SSA3-2012.
 - [México: NOM-024-SSA3-2012](https://dof.gob.mx/nota_detalle.php?codigo=5280847&fecha=30/11/2012) - Texto oficial en el Diario Oficial de la Federación sobre sistemas de registro electrónico para la salud e intercambio de información.
