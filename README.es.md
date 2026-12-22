@@ -18,11 +18,11 @@ English version: [README.md](README.md). Se aceptan contribuciones: ver [CONTRIB
 ## Interoperabilidad
 
 - [Argentina: estándares de salud digital](https://www.argentina.gob.ar/salud/digital/estandares) - Página del Ministerio de Salud sobre los estándares de interoperabilidad de la Red Nacional de Salud Digital, incluidos FHIR y SNOMED CT (Resolución 680/2018).
-- [Argentina: HSI](https://www.argentina.gob.ar/salud/digital/hsi) - Descripción del Ministerio de Salud de la Historia de Salud Integrada, la historia clínica compartida de la Red Nacional de Salud Digital.
+- [Argentina: HSI](https://www.argentina.gob.ar/salud/digital/hsi) - Página del Ministerio de Salud sobre la Historia de Salud Integrada, una herramienta de código abierto con la información clínica y administrativa de una persona, vinculada a la Red Nacional de Salud Digital.
 - [Brasil: guía de implementación FHIR de la RNDS](https://rnds-fhir.saude.gov.br/) - Guía para conectar sistemas de información en salud a la Rede Nacional de Dados em Saúde (RNDS) con FHIR R4.
 - [Brasil: presentación de la RNDS](https://www.gov.br/saude/pt-br/composicao/seidigi/rnds) - Página del Ministerio de Salud sobre la Rede Nacional de Dados em Saúde (RNDS).
 - [Chile: guía de implementación FHIR Chile Core](https://hl7chile.cl/fhir/ig/clcore/) - Guía Chile Core sobre FHIR R4 publicada por HL7 Chile (v1.9.3, borrador de uso de prueba).
-- [Chile: interoperabilidad MINSAL](https://interoperabilidad.minsal.cl/) - Sitio de documentación del Ministerio de Salud sobre la estrategia nacional de interoperabilidad en salud.
+- [Chile: interoperabilidad MINSAL](https://interoperabilidad.minsal.cl/) - Portal del Ministerio de Salud sobre interoperabilidad en salud, con la arquitectura nacional, los componentes compartidos y los proyectos.
 - [HL7 FHIR](https://hl7.org/fhir/) - Especificación oficial de FHIR de HL7, actualmente en la versión 5.0.0.
 
 ## Terminologías
@@ -37,7 +37,7 @@ English version: [README.md](README.md). Se aceptan contribuciones: ver [CONTRIB
 ## Normas y regulación
 
 - [Argentina: normativa de salud digital](https://www.argentina.gob.ar/salud/digital/recursos) - Lista del Ministerio de Salud de resoluciones de salud digital, entre ellas 680/2018 (estándares) y 305/2023 (receta electrónica).
-- [Brasil: LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) - Texto oficial de la Ley 13.709/2018, la Lei Geral de Proteção de Dados Pessoais.
+- [Brasil: LGPD](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) - Texto oficial de la Ley 13.709/2018, la Lei Geral de Proteção de Dados Pessoais.
 - [Brasil: SEIDIGI](https://www.gov.br/saude/pt-br/composicao/seidigi) - Secretaría del Ministerio de Salud que coordina la transformación digital del SUS.
 - [México: DGIS](https://www.gob.mx/salud/acciones-y-programas/direccion-general-de-informacion-en-salud-dgis) - Página de la Dirección General de Información en Salud de la Secretaría de Salud, con la certificación NOM-024-SSA3-2012.
 - [México: NOM-024-SSA3-2012](https://dof.gob.mx/nota_detalle.php?codigo=5280847&fecha=30/11/2012) - Texto oficial en el Diario Oficial de la Federación sobre sistemas de registro electrónico para la salud e intercambio de información.

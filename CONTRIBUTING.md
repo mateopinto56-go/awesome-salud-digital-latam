@@ -56,6 +56,14 @@ En el pull request indica la fecha en que la comprobaste y qué dice la página.
 
 No incluyas correos ni datos personales.
 
+### Comprueba antes de enviar
+
+```
+node --test
+```
+
+La prueba revisa el formato de las entradas, los enlaces repetidos, que ambos README tengan las mismas URL y el orden alfabético.
+
 ## License / Licencia
 
 CC0 1.0. See [LICENSE](LICENSE).
