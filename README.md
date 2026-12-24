@@ -2,7 +2,7 @@
 
 > Digital health in Latin America: standards, terminologies, regulations, open data and open source software.
 
-Versión en español: [README.es.md](README.es.md). Contributions welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [CC0](LICENSE).
+Versión en español: [README.es.md](README.es.md). Contributions welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Every entry needs a verifiable source. Licensed under [CC0](LICENSE).
 
 ## Contents
 

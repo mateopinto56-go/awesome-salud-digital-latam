@@ -20,5 +20,8 @@ jobs:
       - name: Link Checker
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          args: --no-progress --max-retries 2 --timeout 30 --accept 200,206,403,429 './**/*.md'
+          # Some government sites never answer some runners, however long we wait, so a timeout is listed
+          # in the report but does not fail the job. The weekly run is strict: there a timeout does fail,
+          # so a site that stops answering is noticed. A 404 or an unknown domain always fails.
+          args: --no-progress --max-retries 2 --timeout 30 --accept-timeouts=${{ github.event_name != 'schedule' }} --accept 200,206,403,429 './**/*.md'
           fail: true

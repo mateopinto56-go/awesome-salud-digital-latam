@@ -4,7 +4,7 @@ Thanks for helping. Gracias por ayudar.
 
 ## English
 
-1. Open a pull request that adds one entry (or a few) to **both** `README.md` and `README.es.md`.
+1. Open a pull request that adds one entry (or a few) to **both** `README.md` and `README.es.md`. The list is full (40 of 40), so remove one entry from both files for each one you add, and say in the pull request which one goes and why.
 2. Entry format, one line:
 
    `- [Name](https://example.org/page) - Short description ending in a period.`
@@ -31,11 +31,11 @@ Do not include emails or personal data.
 node --test
 ```
 
-The test checks entry format, duplicate links, same URLs in both READMEs and alphabetical order.
+The test checks entry format, duplicate links, same URLs in both READMEs, alphabetical order and the 40-entry limit.
 
 ## Español
 
-1. Abre un pull request que añada una entrada (o pocas) en **los dos** archivos: `README.md` y `README.es.md`.
+1. Abre un pull request que añada una entrada (o pocas) en **los dos** archivos: `README.md` y `README.es.md`. La lista está llena (40 de 40): por cada entrada que añadas, quita una de los dos archivos y di en el pull request cuál sale y por qué.
 2. Formato de entrada, una línea:
 
    `- [Nombre](https://ejemplo.org/pagina) - Descripción corta que termina en punto.`
@@ -62,7 +62,7 @@ No incluyas correos ni datos personales.
 node --test
 ```
 
-La prueba revisa el formato de las entradas, los enlaces repetidos, que ambos README tengan las mismas URL y el orden alfabético.
+La prueba revisa el formato de las entradas, los enlaces repetidos, que ambos README tengan las mismas URL, el orden alfabético y el máximo de 40 entradas.
 
 ## License / Licencia
 
