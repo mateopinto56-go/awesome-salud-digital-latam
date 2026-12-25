@@ -8,8 +8,7 @@ const root = path.join(__dirname, '..');
 const FILES = ['README.md', 'README.es.md'];
 const ENTRY = /^- \[[^\]]+\]\(https?:\/\/[^)\s]+\) - .+\.$/;
 const MAX_ENTRIES = 40;
-// Sections that hold entries. Other headings (contents, contributing, license) are skipped.
-const NON_ENTRY = new Set(['contents', 'contenidos', 'contributing', 'contribuir', 'license', 'licencia']);
+const NON_ENTRY = new Set(['contents', 'contenidos']);
 
 function parse(file) {
   const lines = fs.readFileSync(path.join(root, file), 'utf8').split('\n');
@@ -70,7 +69,6 @@ for (const f of FILES) {
 test('both READMEs list the same URLs in the same sections', () => {
   const [a, b] = FILES.map((f) => data[f]);
   assert.equal(a.length, b.length, 'different number of sections');
-  assert.deepEqual([...urlsOf(a)].sort(), [...urlsOf(b)].sort());
   a.forEach((s, i) => {
     assert.deepEqual([...urlsOf([s])].sort(), [...urlsOf([b[i]])].sort(), 'section ' + (i + 1) + ' differs');
   });
