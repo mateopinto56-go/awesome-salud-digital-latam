@@ -22,7 +22,7 @@ function parse(file) {
       if (current) sections.push(current);
       continue;
     }
-    if (current && line.startsWith('- ')) current.lines.push(line);
+    if (current && /^\s*[-*+] /.test(line)) current.lines.push(line);
   }
   return sections;
 }
@@ -63,7 +63,7 @@ for (const f of FILES) {
   test(f + ': has awesome badge and contents', () => {
     const text = fs.readFileSync(path.join(root, f), 'utf8');
     assert.match(text, /\[!\[Awesome\]\(https:\/\/awesome\.re\/badge\.svg\)\]\(https:\/\/awesome\.re\)/);
-    assert.match(text, /^## (Contents|Contenidos)$/m);
+    assert.match(text, f === 'README.md' ? /^## Contents$/m : /^## Contenidos$/m);
   });
 }
 
@@ -92,6 +92,8 @@ for (const f of FILES) {
   test(f + ': contents links point to existing headings', () => {
     const text = fs.readFileSync(path.join(root, f), 'utf8');
     const anchors = new Set([...text.matchAll(/^#{2,} (.+)$/gm)].map((m) => slug(m[1])));
-    for (const [, a] of text.matchAll(/^- \[[^\]]+\]\(#([^)]+)\)$/gm)) assert.ok(anchors.has(a), f + ': broken anchor #' + a);
+    const links = [...text.matchAll(/^- \[[^\]]+\]\(#([^)]+)\)$/gm)].map((m) => m[1]);
+    for (const a of links) assert.ok(anchors.has(a), f + ': broken anchor #' + a);
+    for (const s of data[f]) assert.ok(links.includes(slug(s.name)), f + ': not in contents: ' + s.name);
   });
 }
