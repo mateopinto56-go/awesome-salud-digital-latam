@@ -4,14 +4,13 @@ Thanks for helping. Gracias por ayudar.
 
 ## English
 
-1. Open a pull request that adds one entry (or a few) to **both** `README.md` and `README.es.md`. The list is full (40 of 40), so remove one entry from both files for each one you add, and say in the pull request which one goes and why.
+1. Open a pull request that adds one entry (or a few) to **both** `README.md` and `README.es.md`. The list holds 40 entries at most and is full, so remove one entry from both files for each one you add, and say in the pull request which one goes and why.
 2. Entry format, one line:
 
    `- [Name](https://example.org/page) - Short description ending in a period.`
 
 3. Place the entry in the right section and keep each section in alphabetical order by name.
 4. No repeated links, in either file. Both READMEs must contain the same URLs.
-5. Keep the list to 40 entries or fewer. If it is full, propose which entry to replace.
 
 ### Verifiable source rule
 
@@ -35,14 +34,13 @@ The test checks entry format, duplicate links, same URLs in both READMEs, alphab
 
 ## Español
 
-1. Abre un pull request que añada una entrada (o pocas) en **los dos** archivos: `README.md` y `README.es.md`. La lista está llena (40 de 40): por cada entrada que añadas, quita una de los dos archivos y di en el pull request cuál sale y por qué.
+1. Abre un pull request que añada una entrada (o pocas) en **los dos** archivos: `README.md` y `README.es.md`. La lista admite 40 entradas como máximo y está llena: por cada entrada que añadas, quita una de los dos archivos y di en el pull request cuál sale y por qué.
 2. Formato de entrada, una línea:
 
    `- [Nombre](https://ejemplo.org/pagina) - Descripción corta que termina en punto.`
 
 3. Ponla en la sección correcta y mantén cada sección en orden alfabético por nombre.
 4. Sin enlaces repetidos y con las mismas URL en ambos README.
-5. Máximo 40 entradas. Si está llena, propón cuál reemplazar.
 
 ### Regla de fuente verificable
 

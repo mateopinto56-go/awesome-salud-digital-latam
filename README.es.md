@@ -2,7 +2,7 @@
 
 > Salud digital en Latinoamérica: normas, estándares, terminologías, datos abiertos y software de código abierto.
 
-English version: [README.md](README.md). Se aceptan contribuciones: ver [CONTRIBUTING.md](CONTRIBUTING.md). Licencia [CC0](LICENSE).
+English version: [README.md](README.md). Se aceptan contribuciones: ver [CONTRIBUTING.md](CONTRIBUTING.md). Cada entrada necesita una fuente verificable. Licencia [CC0](LICENSE).
 
 ## Contenidos
 
@@ -12,8 +12,6 @@ English version: [README.md](README.md). Se aceptan contribuciones: ver [CONTRIB
 - [Datos abiertos y sistemas de información sanitaria](#datos-abiertos-y-sistemas-de-información-sanitaria)
 - [Código abierto](#código-abierto)
 - [Comunidades](#comunidades)
-- [Contribuir](#contribuir)
-- [Licencia](#licencia)
 
 ## Interoperabilidad
 
@@ -72,11 +70,3 @@ English version: [README.md](README.md). Se aceptan contribuciones: ver [CONTRIB
 - [HL7 Chile](https://hl7chile.cl/) - Afiliada chilena de HL7; su sitio anuncia eventos FHIR Connectathon.
 - [HL7 México](https://hl7mexico.com/) - Comunidad mexicana de HL7 con recursos de FHIR.
 - [OpenMRS Talk](https://talk.openmrs.org/) - Foro de discusión de la comunidad mundial de OpenMRS.
-
-## Contribuir
-
-Lee [CONTRIBUTING.md](CONTRIBUTING.md) antes de proponer una entrada. Cada entrada necesita una fuente verificable.
-
-## Licencia
-
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](LICENSE)

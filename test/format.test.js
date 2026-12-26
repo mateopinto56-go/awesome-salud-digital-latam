@@ -8,8 +8,7 @@ const root = path.join(__dirname, '..');
 const FILES = ['README.md', 'README.es.md'];
 const ENTRY = /^- \[[^\]]+\]\(https?:\/\/[^)\s]+\) - .+\.$/;
 const MAX_ENTRIES = 40;
-// Sections that hold entries. Other headings (contents, contributing, license) are skipped.
-const NON_ENTRY = new Set(['contents', 'contenidos', 'contributing', 'contribuir', 'license', 'licencia']);
+const NON_ENTRY = new Set(['contents', 'contenidos']);
 
 function parse(file) {
   const lines = fs.readFileSync(path.join(root, file), 'utf8').split('\n');
@@ -22,7 +21,7 @@ function parse(file) {
       if (current) sections.push(current);
       continue;
     }
-    if (current && line.startsWith('- ')) current.lines.push(line);
+    if (current && /^\s*[-*+] /.test(line)) current.lines.push(line);
   }
   return sections;
 }
@@ -63,14 +62,13 @@ for (const f of FILES) {
   test(f + ': has awesome badge and contents', () => {
     const text = fs.readFileSync(path.join(root, f), 'utf8');
     assert.match(text, /\[!\[Awesome\]\(https:\/\/awesome\.re\/badge\.svg\)\]\(https:\/\/awesome\.re\)/);
-    assert.match(text, /^## (Contents|Contenidos)$/m);
+    assert.match(text, f === 'README.md' ? /^## Contents$/m : /^## Contenidos$/m);
   });
 }
 
 test('both READMEs list the same URLs in the same sections', () => {
   const [a, b] = FILES.map((f) => data[f]);
   assert.equal(a.length, b.length, 'different number of sections');
-  assert.deepEqual([...urlsOf(a)].sort(), [...urlsOf(b)].sort());
   a.forEach((s, i) => {
     assert.deepEqual([...urlsOf([s])].sort(), [...urlsOf([b[i]])].sort(), 'section ' + (i + 1) + ' differs');
   });
@@ -92,6 +90,8 @@ for (const f of FILES) {
   test(f + ': contents links point to existing headings', () => {
     const text = fs.readFileSync(path.join(root, f), 'utf8');
     const anchors = new Set([...text.matchAll(/^#{2,} (.+)$/gm)].map((m) => slug(m[1])));
-    for (const [, a] of text.matchAll(/^- \[[^\]]+\]\(#([^)]+)\)$/gm)) assert.ok(anchors.has(a), f + ': broken anchor #' + a);
+    const links = [...text.matchAll(/^- \[[^\]]+\]\(#([^)]+)\)$/gm)].map((m) => m[1]);
+    for (const a of links) assert.ok(anchors.has(a), f + ': broken anchor #' + a);
+    for (const s of data[f]) assert.ok(links.includes(slug(s.name)), f + ': not in contents: ' + s.name);
   });
 }
